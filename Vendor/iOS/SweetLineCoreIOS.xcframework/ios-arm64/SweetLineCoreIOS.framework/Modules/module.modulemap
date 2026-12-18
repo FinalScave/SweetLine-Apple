@@ -1,0 +1,6 @@
+framework module SweetLineCoreIOS {
+  umbrella header "SweetLineCoreIOS.h"
+  export *
+
+  module * { export * }
+}

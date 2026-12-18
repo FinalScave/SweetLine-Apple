@@ -1,0 +1,6 @@
+framework module SweetLineCoreMacOS {
+  umbrella header "SweetLineCoreMacOS.h"
+  export *
+
+  module * { export * }
+}
